@@ -41,8 +41,13 @@
     var query = fold(document.getElementById("video-q").value);
     return videos.filter(function (video) {
       if (active !== "todos" && video.group !== active) return false;
-      if (!query) return true;
-      return fold(video.title + " " + label(video.group)).indexOf(query) !== -1;
+      var parts = query.split(/\s+/).filter(Boolean);
+      if (!parts.length) return true;
+      var text = fold(video.title + " " + label(video.group));
+      for (var i = 0; i < parts.length; i++) {
+        if (text.indexOf(parts[i]) === -1) return false;
+      }
+      return true;
     });
   }
 
