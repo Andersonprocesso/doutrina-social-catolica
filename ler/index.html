@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <title>Leitor — Doutrina Social da Igreja</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { primary: "#5b0309", "on-primary": "#ffffff", secondary: "#775a19", "secondary-container": "#fed488", surface: "#fcf9f4", "surface-container-low": "#f6f3ee", "on-surface": "#1c1c19", "on-surface-variant": "#574240", outline: "#8a716f" },
+      fontFamily: { headline: ["EB Garamond", "serif"], body: ["Inter", "sans-serif"] }
+    } } }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur border-b border-[#ddc0bd]/50">
+    <div class="max-w-lg mx-auto h-16 px-4 flex items-center gap-3">
+      <a href="/" class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0" aria-label="Início">
+        <img src="/favicon.svg" alt="" class="w-7 h-7"/>
+      </a>
+      <div class="min-w-0">
+        <p class="text-[10px] uppercase tracking-[0.14em] text-secondary font-semibold">Doutrina Social</p>
+        <p class="font-headline text-[20px] text-primary leading-none">Leitor</p>
+      </div>
+    </div>
+  </header>
+  <main class="max-w-lg mx-auto px-4 pt-20 pb-28 flex flex-col gap-3" id="dsi-reader">
+    <p class="text-on-surface-variant">Carregando o documento…</p>
+  </main>
+  <nav class="fixed bottom-0 inset-x-0 z-50 bg-surface/90 backdrop-blur border-t border-[#ddc0bd]/60">
+    <div class="h-16 max-w-lg mx-auto grid grid-cols-5">
+      <a class="flex flex-col items-center justify-center text-[11px] text-on-surface-variant" href="/"><span class="material-symbols-outlined text-[22px]">cottage</span>Início</a>
+      <a class="flex flex-col items-center justify-center text-[11px] text-primary font-semibold" href="/enciclicas"><span class="material-symbols-outlined text-[22px]">local_library</span>Encíclicas</a><a class="flex flex-col items-center justify-center text-[11px] text-on-surface-variant" data-path="videos" href="/videos"><span class="material-symbols-outlined text-[22px]">play_circle</span><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full px-1">Vídeos</span></a>
+      <a class="flex flex-col items-center justify-center text-[11px] text-on-surface-variant" href="/leitor"><span class="material-symbols-outlined text-[22px]">edit_note</span>Leitor</a>
+      <a class="flex flex-col items-center justify-center text-[11px] text-on-surface-variant" href="/formacao"><span class="material-symbols-outlined text-[22px]">school</span>Formação</a>
+    </div>
+  </nav>
+  <script src="/js/dsi.js"></script>
+</body>
+</html>

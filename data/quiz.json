@@ -1,0 +1,447 @@
+[
+  {
+    "id": "sub-horta",
+    "modes": [
+      "rapido",
+      "dilema",
+      "prova"
+    ],
+    "tracks": [
+      "principios"
+    ],
+    "topic": "Subsidiariedade",
+    "prompt": "Uma comunidade de bairro quer organizar a própria horta e uma cooperativa de reciclagem. Qual conduta do poder público combina com a subsidiariedade?",
+    "options": [
+      "Assumir a gestão e ditar todas as regras da horta.",
+      "Ajudar no que a comunidade não consegue sozinha, sem tomar o lugar da iniciativa dela.",
+      "Não oferecer nenhuma ajuda.",
+      "Entregar a área a uma empresa para que ela explore o terreno."
+    ],
+    "answer": 1,
+    "explain": "A subsidiariedade pede que a instância maior socorra a menor e não absorva o que a menor pode fazer. O Compêndio apresenta a origem desse princípio nos nn. 185–186 e indicações concretas nos nn. 187–188, na linha da Quadragesimo Anno (1931).",
+    "docId": "compendio",
+    "n": 185,
+    "cite": "Compêndio, nn. 185–188"
+  },
+  {
+    "id": "bem-comum",
+    "modes": [
+      "rapido",
+      "prova"
+    ],
+    "tracks": [
+      "principios"
+    ],
+    "topic": "Bem comum",
+    "prompt": "No Compêndio, o bem comum é melhor descrito como:",
+    "options": [
+      "As condições da vida em sociedade sem as quais pessoas e grupos não conseguem viver com dignidade.",
+      "O que a maioria decide, mesmo contra a dignidade de alguém.",
+      "O patrimônio do Estado.",
+      "A soma dos interesses de cada pessoa."
+    ],
+    "answer": 0,
+    "explain": "O Compêndio trata o significado do bem comum nos nn. 164–165, a responsabilidade de todos nos nn. 166–167 e a tarefa própria da comunidade política nos nn. 168–170. Não se reduz a vantagem particular nem a uma decisão que ignore a dignidade.",
+    "docId": "compendio",
+    "n": 164,
+    "cite": "Compêndio, nn. 164–170"
+  },
+  {
+    "id": "propriedade",
+    "modes": [
+      "rapido",
+      "prova"
+    ],
+    "tracks": [
+      "economia"
+    ],
+    "topic": "Destinação universal dos bens",
+    "prompt": "Como a Doutrina Social relaciona propriedade privada e destinação universal dos bens?",
+    "options": [
+      "Toda propriedade deve ser abolida.",
+      "Só o Estado pode ser proprietário.",
+      "A propriedade privada é absoluta e não tem dever social.",
+      "A propriedade privada é legítima e fica ordenada ao destino de os bens servirem a todos."
+    ],
+    "answer": 3,
+    "explain": "O Compêndio trata a origem da destinação universal dos bens nos nn. 171–175 e a relação com a propriedade privada nos nn. 176–181. A propriedade é reconhecida e, ao mesmo tempo, não fica fechada sobre o dono.",
+    "docId": "compendio",
+    "n": 176,
+    "cite": "Compêndio, nn. 176–181"
+  },
+  {
+    "id": "pobres",
+    "modes": [
+      "rapido"
+    ],
+    "tracks": [
+      "principios"
+    ],
+    "topic": "Opção pelos pobres",
+    "prompt": "A opção preferencial pelos pobres significa:",
+    "options": [
+      "Trocar a justiça por ajuda sem prazo e sem causa.",
+      "Atender primeiro quem tem mais influência.",
+      "Dar prioridade real a quem está em maior necessidade, sem negar a dignidade dos demais.",
+      "Reservar a vida da Igreja apenas aos pobres."
+    ],
+    "answer": 2,
+    "explain": "O Compêndio liga a destinação universal dos bens a essa opção nos nn. 182–184. A prioridade de quem sofre mais não apaga a dignidade de ninguém.",
+    "docId": "compendio",
+    "n": 182,
+    "cite": "Compêndio, nn. 182–184"
+  },
+  {
+    "id": "participacao",
+    "modes": [
+      "rapido"
+    ],
+    "tracks": [
+      "principios"
+    ],
+    "topic": "Participação",
+    "prompt": "Participar da vida social e política, segundo o Compêndio, é:",
+    "options": [
+      "Um favor do governante.",
+      "Um direito e um dever ligados à dignidade da pessoa, também na democracia.",
+      "Tarefa exclusiva de especialistas.",
+      "Algo contrário à fé."
+    ],
+    "answer": 1,
+    "explain": "O significado da participação está no n. 189, e a relação com a democracia nos nn. 190–191.",
+    "docId": "compendio",
+    "n": 189,
+    "cite": "Compêndio, nn. 189–191"
+  },
+  {
+    "id": "solidariedade",
+    "modes": [
+      "rapido",
+      "prova"
+    ],
+    "tracks": [
+      "principios"
+    ],
+    "topic": "Solidariedade",
+    "prompt": "A solidariedade, na Doutrina Social, é antes de tudo:",
+    "options": [
+      "Um princípio social e uma virtude: a decisão estável de cuidar do bem de cada um e de todos.",
+      "A dispensa de qualquer responsabilidade pessoal.",
+      "Ajuda apenas entre pessoas do mesmo grupo.",
+      "Uma emoção passageira diante de uma notícia."
+    ],
+    "answer": 0,
+    "explain": "O Compêndio apresenta o significado da solidariedade a partir do n. 192 e a descreve como princípio social e virtude moral no n. 193, até o n. 196.",
+    "docId": "compendio",
+    "n": 193,
+    "cite": "Compêndio, nn. 192–196"
+  },
+  {
+    "id": "familia",
+    "modes": [
+      "rapido",
+      "prova"
+    ],
+    "tracks": [
+      "familia"
+    ],
+    "topic": "Família",
+    "prompt": "Para o Compêndio, a família é:",
+    "options": [
+      "Um contrato sem efeito social.",
+      "Um assunto apenas religioso, sem relevância pública.",
+      "Uma criação do Estado moderno.",
+      "A primeira sociedade natural, com papel próprio na vida da pessoa e da sociedade."
+    ],
+    "answer": 3,
+    "explain": "O Compêndio chama a família de primeira sociedade natural nos nn. 209–211 e mostra a importância dela para a pessoa (n. 212) e para a sociedade (nn. 213–214).",
+    "docId": "compendio",
+    "n": 209,
+    "cite": "Compêndio, nn. 209–214"
+  },
+  {
+    "id": "matrimonio",
+    "modes": [
+      "rapido"
+    ],
+    "tracks": [
+      "familia"
+    ],
+    "topic": "Matrimônio",
+    "prompt": "O matrimônio, no Compêndio, é apresentado como:",
+    "options": [
+      "Matéria exclusiva do direito civil.",
+      "Um acordo privado sem dimensão pública.",
+      "A aliança entre um homem e uma mulher, com valor humano e, para os batizados, sacramental.",
+      "Uma forma qualquer de convivência com o mesmo significado."
+    ],
+    "answer": 2,
+    "explain": "O valor do matrimônio está nos nn. 215–218 e o sacramento nos nn. 219–220.",
+    "docId": "compendio",
+    "n": 215,
+    "cite": "Compêndio, nn. 215–220"
+  },
+  {
+    "id": "trabalho",
+    "modes": [
+      "rapido",
+      "prova"
+    ],
+    "tracks": [
+      "economia"
+    ],
+    "topic": "Trabalho",
+    "prompt": "Na linha que vai da Rerum Novarum à Laborem Exercens, o trabalho humano:",
+    "options": [
+      "Vale menos que o capital, porque só o capital produz.",
+      "Tem primazia, porque é ato da pessoa e não mera mercadoria.",
+      "Deve ser evitado.",
+      "Interessa apenas pelo preço de mercado."
+    ],
+    "answer": 1,
+    "explain": "A Laborem Exercens (1981) aprofunda o sentido pessoal do trabalho. A Rerum Novarum (1891) já defendia a dignidade de quem trabalha. O texto oficial abre no leitor.",
+    "docId": "laborem-exercens",
+    "n": null,
+    "cite": "Laborem Exercens (1981)"
+  },
+  {
+    "id": "salario",
+    "modes": [
+      "dilema",
+      "prova"
+    ],
+    "tracks": [
+      "economia"
+    ],
+    "topic": "Salário justo",
+    "prompt": "Uma empresa paga o piso legal, mas esse valor não sustenta o trabalhador e a família dele. O que a Rerum Novarum pede que se reconheça?",
+    "options": [
+      "O salário precisa ser suficiente para uma vida digna do trabalhador e de sua família.",
+      "O salário pode ser trocado por esmola.",
+      "O trabalhador não deve ter encargos de família.",
+      "Qualquer valor aceito pelo mercado já é justo."
+    ],
+    "answer": 0,
+    "explain": "A Rerum Novarum (1891), de Leão XIII, trata o salário justo como exigência da dignidade, não como puro resultado da oferta e da procura. O texto oficial abre no leitor.",
+    "docId": "rerum-novarum",
+    "n": null,
+    "cite": "Rerum Novarum (1891)"
+  },
+  {
+    "id": "paz",
+    "modes": [
+      "rapido"
+    ],
+    "tracks": [],
+    "topic": "Paz",
+    "prompt": "A paz verdadeira, na Pacem in Terris, se apoia em:",
+    "options": [
+      "A ausência de qualquer autoridade.",
+      "O silêncio de quem é lesado.",
+      "O equilíbrio do medo entre armas.",
+      "Verdade, justiça, amor e liberdade."
+    ],
+    "answer": 3,
+    "explain": "A Pacem in Terris (1963), de João XXIII, ordena a paz a esses quatro fundamentos. O texto oficial abre no leitor.",
+    "docId": "pacem-in-terris",
+    "n": null,
+    "cite": "Pacem in Terris (1963)"
+  },
+  {
+    "id": "ecologia",
+    "modes": [
+      "rapido",
+      "dilema",
+      "prova"
+    ],
+    "tracks": [
+      "clima"
+    ],
+    "topic": "Ecologia integral",
+    "prompt": "Uma leitura fiel da Laudato Si' diante da crise ambiental é:",
+    "options": [
+      "Cuidar da paisagem e ignorar o trabalho e a moradia.",
+      "Tratar a natureza como reserva infinita, separada da sorte dos pobres.",
+      "Encarar juntos o dano à terra e o dano a quem é mais frágil.",
+      "Confiar que a técnica dispensa qualquer mudança de hábitos."
+    ],
+    "answer": 2,
+    "explain": "A Laudato Si' (2015) propõe uma ecologia integral: ambiente, economia, trabalho e vida dos pobres não são assuntos separados. O texto oficial abre no leitor.",
+    "docId": "laudato-si",
+    "n": null,
+    "cite": "Laudato Si' (2015)"
+  },
+  {
+    "id": "fraternidade",
+    "modes": [
+      "rapido"
+    ],
+    "tracks": [],
+    "topic": "Fraternidade",
+    "prompt": "A Fratelli Tutti apresenta a fraternidade como:",
+    "options": [
+      "Um laço apenas entre quem pensa do mesmo modo.",
+      "Amizade social aberta, também a quem chega de outro lugar.",
+      "A negação de toda cultura local.",
+      "Um programa somente econômico."
+    ],
+    "answer": 1,
+    "explain": "A Fratelli Tutti (2020), de Francisco, fala de fraternidade e amizade social para além do círculo dos próximos. O texto oficial abre no leitor.",
+    "docId": "fratelli-tutti",
+    "n": null,
+    "cite": "Fratelli Tutti (2020)"
+  },
+  {
+    "id": "caritas",
+    "modes": [
+      "rapido"
+    ],
+    "tracks": [
+      "economia"
+    ],
+    "topic": "Caridade na verdade",
+    "prompt": "Na Caritas in Veritate, o desenvolvimento humano autêntico:",
+    "options": [
+      "Precisa da caridade iluminada pela verdade, com lugar para a gratuidade.",
+      "Se mede apenas pelo crescimento da produção.",
+      "Dispensa instituições e regras.",
+      "Separa a caridade da verdade para evitar conflito."
+    ],
+    "answer": 0,
+    "explain": "A Caritas in Veritate (2009), de Bento XVI, une caridade e verdade e lembra que a vida econômica também precisa de gratuidade. O texto oficial abre no leitor.",
+    "docId": "caritas-in-veritate",
+    "n": null,
+    "cite": "Caritas in Veritate (2009)"
+  },
+  {
+    "id": "evangelii",
+    "modes": [
+      "rapido",
+      "dilema"
+    ],
+    "tracks": [],
+    "topic": "Igreja em saída",
+    "prompt": "A Evangelii Gaudium liga o anúncio do Evangelho a:",
+    "options": [
+      "Um anúncio sem consequência na vida social.",
+      "A substituição da fé por um plano partidário.",
+      "Uma Igreja fechada no que já é confortável.",
+      "Uma Igreja em saída, atenta aos pobres e à desigualdade."
+    ],
+    "answer": 3,
+    "explain": "A Evangelii Gaudium (2013), de Francisco, chama a Igreja a sair e a não se acostumar com a exclusão. O texto oficial abre no leitor.",
+    "docId": "evangelii-gaudium",
+    "n": null,
+    "cite": "Evangelii Gaudium (2013)"
+  },
+  {
+    "id": "saneamento",
+    "modes": [
+      "dilema"
+    ],
+    "tracks": [
+      "principios"
+    ],
+    "topic": "Bem comum",
+    "prompt": "Um prefeito corta o saneamento de um bairro pobre para reduzir o imposto de uma área rica. Essa escolha fere sobretudo:",
+    "options": [
+      "Apenas a etiqueta administrativa.",
+      "A subsidiariedade, porque a cidade fez alguma coisa.",
+      "A tarefa da comunidade política em favor do bem comum.",
+      "O direito de não pagar imposto algum."
+    ],
+    "answer": 2,
+    "explain": "O Compêndio lembra a responsabilidade de todos pelo bem comum nos nn. 166–167 e as tarefas da comunidade política nos nn. 168–170. Um serviço que só a cidade consegue prestar não pode ser retirado de quem precisa para favorecer quem já tem mais.",
+    "docId": "compendio",
+    "n": 168,
+    "cite": "Compêndio, nn. 166–170"
+  },
+  {
+    "id": "praca",
+    "modes": [
+      "dilema"
+    ],
+    "tracks": [
+      "principios"
+    ],
+    "topic": "Participação",
+    "prompt": "O poder público convida uma associação de moradores a opinar sobre a praça e depois ignora o parecer sem motivo. O princípio mais diretamente em jogo é:",
+    "options": [
+      "O sacramento do matrimônio.",
+      "A participação.",
+      "A via da caridade, apenas.",
+      "A abolição da propriedade."
+    ],
+    "answer": 1,
+    "explain": "Participar não é um enfeite da decisão. O Compêndio trata o valor da participação no n. 189 e a participação na democracia nos nn. 190–191.",
+    "docId": "compendio",
+    "n": 190,
+    "cite": "Compêndio, nn. 189–191"
+  },
+  {
+    "id": "valores",
+    "modes": [
+      "rapido"
+    ],
+    "tracks": [
+      "principios"
+    ],
+    "topic": "Verdade, liberdade e justiça",
+    "prompt": "Entre os valores que o Compêndio liga aos princípios sociais estão:",
+    "options": [
+      "Verdade, liberdade e justiça, a caminho da caridade.",
+      "Obediência sem pergunta.",
+      "Indiferença diante do outro.",
+      "Lucro, pressa e sigilo."
+    ],
+    "answer": 0,
+    "explain": "Depois dos princípios, o Compêndio apresenta a verdade (n. 198), a liberdade (nn. 199–200) e a justiça (nn. 201–203), e a caridade como via nos nn. 204–208.",
+    "docId": "compendio",
+    "n": 198,
+    "cite": "Compêndio, nn. 197–208"
+  },
+  {
+    "id": "rio",
+    "modes": [
+      "dilema"
+    ],
+    "tracks": [
+      "clima"
+    ],
+    "topic": "Casa comum",
+    "prompt": "Uma obra polui o rio de que depende um povoado pobre. A resposta mais fiel à Laudato Si' e à opção pelos pobres é:",
+    "options": [
+      "Remover o povoado sem ouvi-lo.",
+      "Tratar o rio como bem sem dever de ninguém.",
+      "Autorizar a obra pelo emprego e deixar o dano para depois.",
+      "Exigir que o dano ao rio e o dano ao povoado sejam enfrentados juntos, com a voz de quem vive ali."
+    ],
+    "answer": 3,
+    "explain": "A opção preferencial pelos pobres está no Compêndio, nn. 182–184. A Laudato Si' (2015) não separa esse cuidado do cuidado da casa comum. Este atalho abre o Compêndio; a encíclica abre pelo mesmo leitor.",
+    "docId": "compendio",
+    "n": 182,
+    "cite": "Compêndio, nn. 182–184, e Laudato Si' (2015)"
+  },
+  {
+    "id": "centesimus",
+    "modes": [
+      "rapido"
+    ],
+    "tracks": [
+      "economia"
+    ],
+    "topic": "Economia e ética",
+    "prompt": "A Centesimus Annus, no centenário da Rerum Novarum, insiste que a economia de mercado:",
+    "options": [
+      "Interessa só aos empresários.",
+      "Basta a si mesma, sem ética e sem regras.",
+      "Precisa de ética, de trabalho digno e de um ordenamento jurídico a serviço da pessoa.",
+      "Deve ser substituída por planejamento total da produção."
+    ],
+    "answer": 2,
+    "explain": "A Centesimus Annus (1991), de João Paulo II, relê a questão social cem anos depois da Rerum Novarum. O mercado é reconhecido e, ao mesmo tempo, não é deixado sem critério moral nem sem o direito. O texto oficial abre no leitor.",
+    "docId": "centesimus-annus",
+    "n": null,
+    "cite": "Centesimus Annus (1991)"
+  }
+]

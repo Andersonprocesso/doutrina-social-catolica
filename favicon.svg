@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Doutrina Social da Igreja">
+  <rect width="64" height="64" rx="14" fill="#5b0309"/>
+  <rect x="3.5" y="3.5" width="57" height="57" rx="12" fill="none" stroke="#c5a059" stroke-width="2"/>
+  <path d="M32 11.5v9.5M27.2 16.2h9.6" stroke="#e9c176" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M14 31.5h15.2c.2 3.2-.4 6.2-2.2 8.6-2.2 2.8-6.2 4.6-13 5.6V31.5z" fill="#fcf9f4"/>
+  <path d="M50 31.5H34.8c-.2 3.2.4 6.2 2.2 8.6 2.2 2.8 6.2 4.6 13 5.6V31.5z" fill="#fcf9f4"/>
+  <path d="M32 31.2v15.2" stroke="#c5a059" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M18 36.2h8.5M37.5 36.2H46M18.6 39.6h7.2M38.2 39.6h6.6" stroke="#ddc0bd" stroke-width="1.1" stroke-linecap="round"/>
+</svg>

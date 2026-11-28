@@ -1,0 +1,142 @@
+[
+  {
+    "id": "rerum-novarum",
+    "title": "Rerum Novarum",
+    "match": ["Rerum Novarum"],
+    "year": 1891,
+    "author": "Leão XIII",
+    "kind": "Encíclica",
+    "themes": "operários trabalho salário propriedade dignidade questão social",
+    "url": "https://www.vatican.va/content/leo-xiii/pt/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html"
+  },
+  {
+    "id": "quadragesimo-anno",
+    "title": "Quadragesimo Anno",
+    "match": ["Quadragesimo Anno"],
+    "year": 1931,
+    "author": "Pio XI",
+    "kind": "Encíclica",
+    "themes": "subsidiariedade ordem social reconstrução economia",
+    "url": "https://www.vatican.va/content/pius-xi/pt/encyclicals/documents/hf_p-xi_enc_19310515_quadragesimo-anno.html"
+  },
+  {
+    "id": "mater-et-magistra",
+    "title": "Mater et Magistra",
+    "match": ["Mater et Magistra"],
+    "year": 1961,
+    "author": "João XXIII",
+    "kind": "Encíclica",
+    "themes": "progresso social agricultura cooperação desenvolvimento",
+    "url": "https://www.vatican.va/content/john-xxiii/pt/encyclicals/documents/hf_j-xxiii_enc_15051961_mater.html"
+  },
+  {
+    "id": "pacem-in-terris",
+    "title": "Pacem in Terris",
+    "match": ["Pacem in Terris"],
+    "year": 1963,
+    "author": "João XXIII",
+    "kind": "Encíclica",
+    "themes": "paz direitos humanos verdade justiça liberdade desarmamento",
+    "url": "https://www.vatican.va/content/john-xxiii/pt/encyclicals/documents/hf_j-xxiii_enc_11041963_pacem.html"
+  },
+  {
+    "id": "populorum-progressio",
+    "title": "Populorum Progressio",
+    "match": ["Populorum Progressio"],
+    "year": 1967,
+    "author": "Paulo VI",
+    "kind": "Encíclica",
+    "themes": "desenvolvimento integral solidariedade povos justiça",
+    "url": "https://www.vatican.va/content/paul-vi/pt/encyclicals/documents/hf_p-vi_enc_26031967_populorum.html"
+  },
+  {
+    "id": "octogesima-adveniens",
+    "title": "Octogesima Adveniens",
+    "match": ["Octogesima Adveniens"],
+    "year": 1971,
+    "author": "Paulo VI",
+    "kind": "Carta apostólica",
+    "themes": "cidade política urbanização juventude mulheres",
+    "url": "https://www.vatican.va/content/paul-vi/pt/apost_letters/documents/hf_p-vi_apl_19710514_octogesima-adveniens.html"
+  },
+  {
+    "id": "laborem-exercens",
+    "title": "Laborem Exercens",
+    "match": ["Laborem Exercens"],
+    "year": 1981,
+    "author": "João Paulo II",
+    "kind": "Encíclica",
+    "themes": "trabalho capital primado subjetivo sindicatos",
+    "url": "https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html"
+  },
+  {
+    "id": "sollicitudo-rei-socialis",
+    "title": "Sollicitudo Rei Socialis",
+    "match": ["Sollicitudo Rei Socialis"],
+    "year": 1987,
+    "author": "João Paulo II",
+    "kind": "Encíclica",
+    "themes": "solidariedade estruturas de pecado desenvolvimento",
+    "url": "https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_30121987_sollicitudo-rei-socialis.html"
+  },
+  {
+    "id": "centesimus-annus",
+    "title": "Centesimus Annus",
+    "match": ["Centesimus Annus"],
+    "year": 1991,
+    "author": "João Paulo II",
+    "kind": "Encíclica",
+    "themes": "mercado ética liberdade capitalismo centenário",
+    "url": "https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html"
+  },
+  {
+    "id": "compendio",
+    "title": "Compêndio da Doutrina Social da Igreja",
+    "match": ["Compêndio da DSI", "Compêndio da Doutrina Social da Igreja"],
+    "year": 2004,
+    "author": "Pontifício Conselho Justiça e Paz",
+    "kind": "Compêndio",
+    "themes": "bem comum subsidiariedade solidariedade dignidade família trabalho economia política paz ambiente",
+    "url": "https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_po.html"
+  },
+  {
+    "id": "caritas-in-veritate",
+    "title": "Caritas in Veritate",
+    "match": ["Caritas in Veritate"],
+    "year": 2009,
+    "author": "Bento XVI",
+    "kind": "Encíclica",
+    "themes": "caridade verdade gratuidade desenvolvimento bioética",
+    "url": "https://www.vatican.va/content/benedict-xvi/pt/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html"
+  },
+  {
+    "id": "evangelii-gaudium",
+    "title": "Evangelii Gaudium",
+    "match": ["Evangelii Gaudium"],
+    "year": 2013,
+    "author": "Francisco",
+    "kind": "Exortação apostólica",
+    "themes": "evangelização pobres inclusão paz social desigualdade",
+    "url": "https://www.vatican.va/content/francesco/pt/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html"
+  },
+  {
+    "id": "laudato-si",
+    "title": "Laudato Si'",
+    "match": ["Laudato Si'", "Laudato Si’", "Laudato Si"],
+    "year": 2015,
+    "author": "Francisco",
+    "kind": "Encíclica",
+    "themes": "ecologia integral casa comum meio ambiente clima",
+    "url": "https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html"
+  },
+  {
+    "id": "fratelli-tutti",
+    "title": "Fratelli Tutti",
+    "match": ["Fratelli Tutti"],
+    "year": 2020,
+    "author": "Francisco",
+    "kind": "Encíclica",
+    "themes": "fraternidade amizade social migrantes paz samaritano",
+    "url": "https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html"
+  }
+]
