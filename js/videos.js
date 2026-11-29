@@ -63,8 +63,10 @@
     document.getElementById("video-count").textContent = items.length + (items.length === 1 ? " vídeo" : " vídeos");
     document.getElementById("video-list").innerHTML = items.map(function (video) {
       return '<article id="v-' + esc(video.id) + '" class="rounded-2xl bg-surface-container-low p-3 shadow-sm flex flex-col gap-2" data-id="' + esc(video.id) + '">' +
-        '<div data-frame><button type="button" class="w-full aspect-video rounded-xl bg-primary text-on-primary flex flex-col items-center justify-center gap-1" data-play="' + esc(video.id) + '">' +
-        '<span class="material-symbols-outlined text-[36px]">play_circle</span><span class="font-label-md text-label-md">Assistir</span></button></div>' +
+        '<div data-frame><button type="button" class="relative w-full aspect-video rounded-xl overflow-hidden bg-primary text-on-primary" data-play="' + esc(video.id) + '">' +
+        '<img src="https://i.ytimg.com/vi/' + esc(video.id) + '/hqdefault.jpg" alt="" class="absolute inset-0 h-full w-full object-cover" loading="lazy" decoding="async"/>' +
+        '<span class="absolute inset-0 bg-black/20"></span>' +
+        '<span class="relative flex h-full flex-col items-center justify-center gap-1"><span class="material-symbols-outlined text-[40px]">play_circle</span><span class="font-label-md text-label-md">Assistir</span></span></button></div>' +
         '<div class="flex items-center justify-between gap-2"><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">' + esc(label(video.group)) + '</span>' +
         '<span class="font-label-sm text-label-sm text-on-surface-variant">' + esc(when(video.date)) + '</span></div>' +
         '<h3 class="font-title-md text-title-md text-primary leading-snug">' + esc(video.title) + '</h3>' +
